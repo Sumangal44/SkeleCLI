@@ -16,7 +16,7 @@ importers:
         version: 13.4.1(@types/node@24.2.1)
       prettier:
         specifier: ^3.5.3
-        version: 3.8.1
+        version: 3.9.4
 
 packages:
 
@@ -200,8 +200,8 @@ packages:
     resolution: {integrity: sha512-dkEJPVvun4FryqBmZ5KhDo0K9iDXAwn08tMLDinNdRBNPcYEDiWYysLcc6k3mjTMlbP9KyylvRpd4wFtwrT9rw==}
     engines: {node: ^20.17.0 || >=22.9.0}
 
-  prettier@3.8.1:
-    resolution: {integrity: sha512-UOnG6LftzbdaHZcKoPFtOcCKztrQ57WkHDeRD9t/PTQtmT0NHSeWWepj6pS0z/N7+08BHFDQVUrfmfMRcZwbMg==}
+  prettier@3.9.4:
+    resolution: {integrity: sha512-yWG/o/4oJfo036EKAfK6ACAoDOfHeRHx4tuxkfBZiauURiaSmYwlpOr5LQqKtIkRD2z1PLteme2WoxEnj4tHTg==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -392,7 +392,7 @@ snapshots:
 
   mute-stream@3.0.0: {}
 
-  prettier@3.8.1: {}
+  prettier@3.9.4: {}
 
   run-async@4.0.6: {}
 
